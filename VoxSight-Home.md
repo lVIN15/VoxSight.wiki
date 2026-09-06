@@ -21,6 +21,6 @@ https://docs.google.com/forms/d/e/1FAIpQLSdRDE8KRd4K2JGEGmp8wUCcHqVrTf2IGk7PchtQ
 ## Documentation
 https://drive.google.com/drive/folders/1bTvqfY4SU59ftv9uX-JNv4mgkbKDLEgJ?usp=sharing
 
-##Latest Release (Pre-release)
+## Latest Release (Pre-release)
 https://github.com/lVIN15/VoxSight/releases
 
